@@ -1,0 +1,17 @@
+{
+ "name": "nbc_zmp_preview",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "below the servo without preview, final centre of mass on the last foot",
+ "metric": "ZMP RMS error m (lower is better)",
+ "value": 0.0113,
+ "chance": 0.7492,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.0,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 07:10",
+ "notes": "ZMP preview control (Kajita et al. 2003): LQ integral servo with 1.6 s preview, gains from the discrete Riccati equation (scipy); 20 walks x 2 axes, largest ZMP error 0.169 m, largest final centre-of-mass error 0.0000 m; 0 s CPU; seed 777"
+}
